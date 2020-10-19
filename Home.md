@@ -16,7 +16,7 @@ Be sure the checkbox is checked.
 # How to use it.
 Once the add-on is installed and enabled, just go to the **Add** menu in the 3D view then **Mesh** and you'll find the **Add Skin Object**.
 You can also use the default shortcut Shit + A to open the **Add** menu in the 3D view.
-The object as only one vertex. to add more vertices, you need to go into Edit Mode the press E to extrude more vertex and egdes.
+The object has only one vertex. to add more vertices, you need to go into Edit Mode the press E to extrude more vertex and egdes.
 
 
 
